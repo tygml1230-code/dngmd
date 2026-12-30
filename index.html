@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIM MASTER - 과녁 게임</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+    <!-- 게임 제목 -->
+    <h1>🎯 AIM MASTER</h1>
+    <p class="subtitle">움직이는 과녁을 맞혀보세요!</p>
+
+    <!-- 점수와 시간 -->
+    <section class="score-board">
+      <div class="score-box">
+        <span>점수</span>
+        <strong id="score">0</strong>
+      </div>
+
+      <div class="score-box">
+        <span>남은 시간</span>
+        <strong id="time">30</strong>
+      </div>
+
+      <div class="score-box">
+        <span>명중</span>
+        <strong id="hits">0</strong>
+      </div>
+    </section>
+
+    <!-- 게임 화면 -->
+    <section id="game-area">
+      <div id="target">🎯</div>
+
+      <div id="message">
+        시작 버튼을 눌러주세요!
+      </div>
+    </section>
+
+    <!-- 게임 버튼 -->
+    <button id="start-btn">게임 시작하기</button>
+
+    <p class="guide">
+      🎯 움직이는 과녁을 클릭하거나 터치하세요!
+    </p>
+
+    <p id="result"></p>
+  </main>
+
+  <!-- 자바스크립트 연결 -->
+  <script src="script.js"></script>
+
+</body>
+</html>
